@@ -1,12 +1,12 @@
 function Home() {
   return (
     <>
-      <main className="bg-slate-50 flex justify-center">
-        <section className="container grid grid-cols-2 text-slate-800">
+      <main className="bg-indigo-900 flex justify-center">
+        <section className="container grid grid-cols-2 text-white">
           <article className="flex flex-col gap-4 items-center justify-center py-4">
              <h1 className="text-5xl font-bold">Seja Bem Vindo!</h1>
-             <p className="text-x1 text-slate-500">Expresse aqui seus pensamentos e opiniões</p>
-             <button className="rounded bg-indigo-500 text-white border-white border-solid border-2 py-2 px-4">
+             <p className="text-x1">Expresse aqui seus pensamentos e opiniões</p>
+             <button className="rounded text-white border-white border-solid border-2 py-2 px-4">
                 Nova Postagem
                 </button>
           </article>

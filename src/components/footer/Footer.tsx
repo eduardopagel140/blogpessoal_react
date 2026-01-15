@@ -1,4 +1,4 @@
-import { FacebookLogoIcon, InstagramLogoIcon, LinkedinLogoIcon } from "@phosphor-icons/react"
+import { GithubLogoIcon, InstagramLogoIcon, LinkedinLogoIcon } from "@phosphor-icons/react"
 
 function Footer() {
 
@@ -6,16 +6,22 @@ function Footer() {
 
   return (
     <>
-      <div className="flex justify-center bg-slate-50 text-slate-800">
+      <div className="flex justify-center bg-indigo-900 text-white">
         <div className="container flex flex-col items-center py-4">
           <p className="text-xl font-bold">
             Eduardo Pagel | Blog Pessoal Generation | Copyright: {data}
           </p>
           <p className="text-lg">Acesse nossas redes sociais</p>
           <div className="flex gap-2">
-            <LinkedinLogoIcon size={40} weight="bold" />
-            <InstagramLogoIcon size={40} weight="bold" />
-            <FacebookLogoIcon size={40} weight="bold" />
+            <a href="https://www.linkedin.com/in/eduardo-pagel-827536127" target="_blank">
+              <LinkedinLogoIcon size={40} weight="bold" />
+            </a>
+            <a href="https://www.instagram.com/eduardo_pagel" target="_blank">
+              <InstagramLogoIcon size={40} weight="bold" />
+            </a>
+            <a href="https://github.com/eduardopagel140" target="_blank">
+              <GithubLogoIcon size={40} weight="bold" />
+            </a>
           </div>
         </div>
       </div>

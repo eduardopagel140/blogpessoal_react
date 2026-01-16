@@ -4,8 +4,8 @@ import { login } from "../services/Service";
 
 interface AuthContextProps {
   usuario: UsuarioLogin
-  handleLogout() : void
-  handleLogin(usuario: UsuarioLogin) : Promise<void>
+  handleLogout(): void
+  handleLogin(usuario: UsuarioLogin): Promise<void>
   isLoading: boolean
 }
 
@@ -15,7 +15,7 @@ interface AuthProviderProps {
 
 export const AuthContext = createContext({} as AuthContextProps)
 
-export function AuthProvider({children} : AuthProviderProps) {
+export function AuthProvider({ children }: AuthProviderProps) {
   const [usuario, setUsuario] = useState<UsuarioLogin>({
     id: 0,
     nome: '',
@@ -51,7 +51,7 @@ export function AuthProvider({children} : AuthProviderProps) {
   }
 
   return(
-    <AuthContext.Provider value={{usuario, handleLogin, handleLogout, isLoading}}>
+    <AuthContext.Provider value={{ usuario, handleLogin, handleLogout, isLoading }}>
       {children}
     </AuthContext.Provider>
   )
